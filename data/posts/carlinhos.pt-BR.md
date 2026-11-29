@@ -1,13 +1,14 @@
 ---
-title: "carlinhos"
-summary: ""
+title: "Carlinhos"
+summary: "Sobre meu amigo e mentor que partiu muito cedo."
 slug: "carlinhos"
 postId: "bYxei"
 locale: "pt-BR"
 availableLocales: ["pt-BR"]
-postTags: []
-tags: []
+postTags: ["Amizades", "Pessoas", "Liderança"]
+tags: ["Amizades", "Pessoas", "Liderança"]
 writtenAt: "2026-11-26T08:46:13.346Z"
+assetsPath: "carlinhos"
 ---
 
 Eu não sei ao certo quando eu conheci o Carlinhos. Minha mãe trabalha na mesma
