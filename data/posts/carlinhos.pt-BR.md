@@ -40,12 +40,12 @@ batia papo com Carlinhos e o Fiu.
 Entre um atendimento e outro, eu puxava uma cadeira e a colocava ao lado do Carlinhos
 e assistia ele programar. Ali eu via a maestria de alguém, que, em 2006,
 já tinha ido muito além das míticas 10.000 horas de Clipper.
-Ali ele me mostrava como ele organizava o código, quebrava funções. refatorava o
+Ali ele me mostrava como ele organizava o código, quebrava funções, refatorava o
 código. Eu lembro que ele conhecia as variáveis globais do sistema de cor.
 
 Carlinhos me ensinou a pensar críticamente, a prestar atenção nos efeitos colaterais,
 como escrever um script de migração de dados. Pra que serve um índice, e como
-organizar uma atualização de um sistema no dia.
+organizar uma atualização de um sistema no dia da entrega para o cliente.
 
 Depois de um tempo ele me deixou escrever minhas primeiras alterações no sistema.
 Ele preparou meu ambiente, não deixou eu cair nas armadilhas de colocar para funcionar
